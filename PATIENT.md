@@ -29,7 +29,7 @@ Cosme Garcia
 <img src="https://github.com/user-attachments/assets/f4d75b89-1ad1-4081-a95a-a768955ab762" alt="HUGTiP" height="15"/>,
 <img src="https://github.com/user-attachments/assets/c4ea5efc-2e8b-4faa-aa9a-b8ef8d9d98a2" alt="CIBERCV" height="15"/>
 
-$\dagger$: These authors contributed equally: **Laura Miro**, Ruochen Wu.
+$\dagger$: These authors contributed equally: Laura Miro, **Ruochen Wu**.
 
 ---
 
