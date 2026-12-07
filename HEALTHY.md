@@ -3,7 +3,7 @@
 # HEALTHY COHORT
 [**A dataset of 120 GHz millimeter-wave radar vital signals with synchronized reference recordings**](https://doi.org/10.1038/s41597-026-07016-6)
 
-**Ruochen Wu** <sup>✉,</sup> $^{\dagger}$
+[**Ruochen Wu**](https://Rc-W024.github.io) <sup>✉,</sup> $^{\dagger}$
 <img src="https://github.com/user-attachments/assets/cacf370a-b89f-454b-a7b8-55c6d49d3ce8" alt="UPC" height="15"/>
 <img src="https://github.com/user-attachments/assets/42faadef-7999-4130-a4fc-84a467b37e95" alt="CommSensLab" height="15"/> &nbsp; &nbsp;
 [Laura Miro](https://futur.upc.edu/37088913) $^{\dagger}$
