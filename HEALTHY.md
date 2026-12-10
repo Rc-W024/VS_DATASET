@@ -28,7 +28,7 @@ $\dagger$: These authors contributed equally: **Ruochen Wu**, Laura Miro.
 
 ---
 
-🔗 **Dataset (A New Dataset for Millimeter-Wave Radar Vital Sensing With Reference Signals) DOI:** [**10.21227/wq68-sv85**](https://doi.org/10.21227/wq68-sv85) 🔗
+🔗 ***A New Dataset for Millimeter-Wave Radar Vital Sensing With Reference Signals* DOI:** [**10.21227/wq68-sv85**](https://doi.org/10.21227/wq68-sv85) 🔗
 
 **Catalan Open Research Area. Repositori de Dades de Recerca** *(Alternate access)*: [10.34810/data2962](https://doi.org/10.34810/data2962)
 </div>
